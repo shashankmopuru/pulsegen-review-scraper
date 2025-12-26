@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Great collaboration tool",
+    "description": "Slack has improved our team's communication and productivity.",
+    "date": "Jan 10, 2023",
+    "reviewer": "John Doe",
+    "rating": "5"
+  },
+  {
+    "title": "Good but expensive",
+    "description": "The features are great, but the pricing is a bit high for small teams.",
+    "date": "Feb 5, 2023",
+    "reviewer": "Jane Smith",
+    "rating": "4"
+  }
+]
